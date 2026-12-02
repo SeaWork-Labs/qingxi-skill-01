@@ -1,0 +1,62 @@
+{
+  "version": "1.0.0",
+  "total": 36,
+  "dimensions": {
+    "SO": {
+      "name": "安稳—机会",
+      "questions": [
+        {"id": 1, "dimension": "SO", "question": "收到一笔计划外的奖金，你通常更倾向于：", "options": [{"key": "A", "text": "存起来、偿还负债或补充应急资金", "score": "S"}, {"key": "B", "text": "用于学习、投资或尝试新的机会", "score": "O"}]},
+        {"id": 2, "dimension": "SO", "question": "在收入水平相近的情况下，你更愿意选择：", "options": [{"key": "A", "text": "收入可能波动，但未来增长空间更大的工作", "score": "O"}, {"key": "B", "text": "收入相对稳定，但增长速度比较平稳的工作", "score": "S"}]},
+        {"id": 3, "dimension": "SO", "question": "面对一个自己基本能理解、但结果并不确定的赚钱机会，你更可能：", "options": [{"key": "A", "text": "先用可以承受的小金额尝试", "score": "O"}, {"key": "B", "text": "等它得到更多验证后再考虑", "score": "S"}]},
+        {"id": 4, "dimension": "SO", "question": "对你来说，钱最重要的作用更接近：", "options": [{"key": "A", "text": "让我在意外发生时仍然有退路", "score": "S"}, {"key": "B", "text": "让我能够进入原本无法进入的生活", "score": "O"}]},
+        {"id": 5, "dimension": "SO", "question": "当账户余额明显超过日常所需时，你首先想到的是：", "options": [{"key": "A", "text": "寻找新的投资、学习或增长方向", "score": "O"}, {"key": "B", "text": "继续提高自己的安全储备", "score": "S"}]},
+        {"id": 6, "dimension": "SO", "question": "选择一份副业时，你更偏向：", "options": [{"key": "A", "text": "收入不高但比较确定的项目", "score": "S"}, {"key": "B", "text": "收入不确定但可能有较大回报的项目", "score": "O"}]},
+        {"id": 7, "dimension": "SO", "question": "当收入明显提高后，你更可能优先：", "options": [{"key": "A", "text": "投入新的技能、项目或生活可能性", "score": "O"}, {"key": "B", "text": "提高储蓄比例和长期保障水平", "score": "S"}]},
+        {"id": 8, "dimension": "SO", "question": "面对一笔利率较低、还款压力也不大的负债，你更倾向于：", "options": [{"key": "A", "text": "尽量提前还清，让自己更安心", "score": "S"}, {"key": "B", "text": "保留现金，把钱用于其他机会", "score": "O"}]},
+        {"id": 9, "dimension": "SO", "question": "面对一个职业方向选择，你通常更容易被哪一种吸引：", "options": [{"key": "A", "text": "尚未成熟，但可能快速发展的新领域", "score": "O"}, {"key": "B", "text": "路径明确、经验和规则都比较成熟的领域", "score": "S"}]}
+      ]
+    },
+    "AV": {
+      "name": "分析—价值",
+      "questions": [
+        {"id": 10, "dimension": "AV", "question": "购买一件价格较高的商品时，你通常更关注：", "options": [{"key": "A", "text": "使用频率、价格、性能和替代方案", "score": "A"}, {"key": "B", "text": "它是否符合我的审美和想要的生活", "score": "V"}]},
+        {"id": 11, "dimension": "AV", "question": "面对两份收入差不多的工作，你更容易因为哪一点做出选择：", "options": [{"key": "A", "text": "更认同这份工作的意义和文化", "score": "V"}, {"key": "B", "text": "工作时间、晋升概率和长期收入更合适", "score": "A"}]},
+        {"id": 12, "dimension": "AV", "question": "决定是否报名一门昂贵课程时，你更看重：", "options": [{"key": "A", "text": "它能否带来明确、可衡量的回报", "score": "A"}, {"key": "B", "text": "它是否真正吸引我、符合我的长期兴趣", "score": "V"}]},
+        {"id": 13, "dimension": "AV", "question": "给重要的人挑选礼物时，你通常更倾向于：", "options": [{"key": "A", "text": "实用、耐用，对方确实能经常使用", "score": "A"}, {"key": "B", "text": "有纪念意义，能够准确表达自己的心意", "score": "V"}]},
+        {"id": 14, "dimension": "AV", "question": "你更容易用哪种方式判断自己的财务状况是否变好：", "options": [{"key": "A", "text": "储蓄、负债、现金流等数字持续改善", "score": "A"}, {"key": "B", "text": "自己越来越能按照想要的方式生活", "score": "V"}]},
+        {"id": 15, "dimension": "AV", "question": "必须削减支出时，你通常更倾向于：", "options": [{"key": "A", "text": "尽量保留那些对自己有特殊意义的项目", "score": "V"}, {"key": "B", "text": "优先削减实际使用价值最低的项目", "score": "A"}]},
+        {"id": 16, "dimension": "AV", "question": "两个产品价格和功能相近时，你更可能选择：", "options": [{"key": "A", "text": "更符合自己价值观和品牌理念的产品", "score": "V"}, {"key": "B", "text": "参数、服务和实际性价比更好的产品", "score": "A"}]},
+        {"id": 17, "dimension": "AV", "question": "面对两个风险相近的投资方向，你通常更重视：", "options": [{"key": "A", "text": "预期收益、波动范围和退出条件", "score": "A"}, {"key": "B", "text": "自己是否认同它所代表的行业和方向", "score": "V"}]},
+        {"id": 18, "dimension": "AV", "question": "一项体验价格较高，而且无法带来实际回报，你更接近：", "options": [{"key": "A", "text": "只要它足够重要、能留下珍贵体验，就可能值得", "score": "V"}, {"key": "B", "text": "仍然需要考虑价格、频率和其他替代选择", "score": "A"}]}
+      ]
+    },
+    "PF": {
+      "name": "规划—灵活",
+      "questions": [
+        {"id": 19, "dimension": "PF", "question": "工资到账后，你通常更接近：", "options": [{"key": "A", "text": "先划分储蓄、还款和日常消费额度", "score": "P"}, {"key": "B", "text": "先正常使用，再根据实际余额调整", "score": "F"}]},
+        {"id": 20, "dimension": "PF", "question": "为一次旅行准备预算时，你更倾向于：", "options": [{"key": "A", "text": "只确定交通住宿等核心项目，其他随时调整", "score": "F"}, {"key": "B", "text": "提前设定总预算和各类支出范围", "score": "P"}]},
+        {"id": 21, "dimension": "PF", "question": "如果你的收入每个月并不固定，你更愿意：", "options": [{"key": "A", "text": "仍然按照固定比例分配储蓄和消费", "score": "P"}, {"key": "B", "text": "根据当月收入和具体情况重新安排", "score": "F"}]},
+        {"id": 22, "dimension": "PF", "question": "突然出现一笔金额不小的计划外支出时，你通常会：", "options": [{"key": "A", "text": "先解决眼前问题，之后再慢慢平衡", "score": "F"}, {"key": "B", "text": "立即重新调整本月和后续的财务计划", "score": "P"}]},
+        {"id": 23, "dimension": "PF", "question": "设定长期财务目标时，你更喜欢：", "options": [{"key": "A", "text": "保留大方向，不把每一步规定得太死", "score": "F"}, {"key": "B", "text": "设置具体金额、时间点和阶段目标", "score": "P"}]},
+        {"id": 24, "dimension": "PF", "question": "对于房租、信用卡、会员费等固定账单，你更倾向于：", "options": [{"key": "A", "text": "使用自动扣款、日历或固定提醒", "score": "P"}, {"key": "B", "text": "到时间附近再根据情况处理", "score": "F"}]},
+        {"id": 25, "dimension": "PF", "question": "准备进行一笔长期投资时，你更倾向于：", "options": [{"key": "A", "text": "等待自己认为更合适的时机再投入", "score": "F"}, {"key": "B", "text": "按照预先设定的周期和金额执行", "score": "P"}]},
+        {"id": 26, "dimension": "PF", "question": "看到一件很适合自己、但原本没有计划购买的商品时，你更可能：", "options": [{"key": "A", "text": "先放入清单，过一段时间再决定", "score": "P"}, {"key": "B", "text": "认为机会合适就及时购买", "score": "F"}]},
+        {"id": 27, "dimension": "PF", "question": "对于每年都会出现的大额支出，你更倾向于：", "options": [{"key": "A", "text": "到需要时再结合当时的现金流解决", "score": "F"}, {"key": "B", "text": "提前几个月逐步准备这笔钱", "score": "P"}]}
+      ]
+    },
+    "IR": {
+      "name": "独立—关系",
+      "questions": [
+        {"id": 28, "dimension": "IR", "question": "准备做一笔主要影响你自己的大额消费时，你通常会：", "options": [{"key": "A", "text": "自己判断，不太需要获得其他人的认可", "score": "I"}, {"key": "B", "text": "和重要的人讨论后再决定", "score": "R"}]},
+        {"id": 29, "dimension": "IR", "question": "钱带给你的理想状态，更接近：", "options": [{"key": "A", "text": "可以和重要的人过上更稳定、更丰富的生活", "score": "R"}, {"key": "B", "text": "拥有不依赖别人也能作出选择的能力", "score": "I"}]},
+        {"id": 30, "dimension": "IR", "question": "亲近的家人遇到经济困难时，你更接近：", "options": [{"key": "A", "text": "先明确自己能够承担的范围，再决定如何帮助", "score": "I"}, {"key": "B", "text": "只要对方确实需要，会优先解决家庭问题", "score": "R"}]},
+        {"id": 31, "dimension": "IR", "question": "进入长期伴侣关系后，你更喜欢：", "options": [{"key": "A", "text": "保留各自相对独立的账户和支配空间", "score": "I"}, {"key": "B", "text": "建立更多共同账户和共同财务目标", "score": "R"}]},
+        {"id": 32, "dimension": "IR", "question": "一个职业机会对你个人很好，但会明显影响家人的生活安排，你更容易：", "options": [{"key": "A", "text": "优先考虑家人的整体感受和共同安排", "score": "R"}, {"key": "B", "text": "优先考虑自己的成长和长期发展", "score": "I"}]},
+        {"id": 33, "dimension": "IR", "question": "获得一笔额外收入后，你更容易想到：", "options": [{"key": "A", "text": "和亲近的人一起庆祝或分享", "score": "R"}, {"key": "B", "text": "用它奖励自己或支持自己的计划", "score": "I"}]},
+        {"id": 34, "dimension": "IR", "question": "重要的人出现临时资金困难时，你更倾向于：", "options": [{"key": "A", "text": "和对方一起寻找解决方案，必要时共同承担", "score": "R"}, {"key": "B", "text": "在自己预先设定的承受范围内提供帮助", "score": "I"}]},
+        {"id": 35, "dimension": "IR", "question": "制定长期财务目标时，你更容易从哪里开始：", "options": [{"key": "A", "text": "自己最想实现的人生目标", "score": "I"}, {"key": "B", "text": "家庭或伴侣共同希望实现的目标", "score": "R"}]},
+        {"id": 36, "dimension": "IR", "question": "如果突然获得一笔数额较大的钱，你更倾向于：", "options": [{"key": "A", "text": "提高自己的自由度，支持个人计划", "score": "I"}, {"key": "B", "text": "改善家庭生活或创造共同体验", "score": "R"}]}
+      ]
+    }
+  }
+}
